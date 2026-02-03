@@ -1,0 +1,46 @@
+.product-card-image {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-card-image {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background: #064E3B;
+  color: white;
+  padding: 1rem 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #053D2E;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #1A1A1A;
+  color: #1A1A1A;
+  padding: 1rem 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #1A1A1A;
+  color: white;
+}
+
+.nav-glass {
+  background: rgba(249, 249, 247, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.05);
+}

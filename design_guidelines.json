@@ -1,0 +1,140 @@
+{
+  "identity": {
+    "name": "Odhanee Boutique",
+    "archetype": "Jewel & Luxury",
+    "tone": "Elegant, Exclusive, Artistic, Timeless",
+    "target_audience": "Fashion-conscious individuals seeking unique, high-quality boutique wear."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif",
+      "accent": "Cormorant Garamond, serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-medium tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl font-normal tracking-tight",
+      "h3": "text-2xl md:text-3xl font-normal",
+      "body_lg": "text-lg md:text-xl font-light leading-relaxed",
+      "body_base": "text-base font-light leading-relaxed",
+      "caption": "text-xs uppercase tracking-[0.2em] font-medium"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Manrope:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": "#064E3B",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#D4AF37",
+      "secondary_foreground": "#000000",
+      "background": "#F9F9F7",
+      "foreground": "#1A1A1A",
+      "muted": "#F2F2F0",
+      "muted_foreground": "#666666",
+      "border": "#E5E5E5",
+      "accent": "#F0EBE0"
+    },
+    "usage": {
+      "background": "bg-[#F9F9F7]",
+      "text_main": "text-[#1A1A1A]",
+      "text_muted": "text-[#666666]",
+      "brand_accent": "text-[#064E3B]",
+      "gold_accent": "text-[#D4AF37] or border-[#D4AF37]"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-24 md:py-32",
+      "grid_gap": "gap-8 md:gap-12"
+    },
+    "grid_system": {
+      "product_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16",
+      "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 auto-rows-[minmax(200px,auto)]"
+    },
+    "containers": {
+      "max_width": "max-w-[1600px] mx-auto"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#064E3B] text-white px-8 py-4 rounded-none uppercase tracking-widest text-xs hover:bg-[#053D2E] transition-all duration-300",
+      "secondary": "bg-transparent border border-[#1A1A1A] text-[#1A1A1A] px-8 py-4 rounded-none uppercase tracking-widest text-xs hover:bg-[#1A1A1A] hover:text-white transition-all duration-300",
+      "ghost": "text-[#1A1A1A] uppercase tracking-widest text-xs hover:text-[#D4AF37] transition-colors duration-300"
+    },
+    "cards": {
+      "product": "group relative block",
+      "product_image": "aspect-[3/4] w-full object-cover bg-[#F2F2F0] transition-transform duration-500 group-hover:scale-105",
+      "product_info": "mt-4 flex justify-between items-start"
+    },
+    "inputs": {
+      "style": "bg-transparent border-b border-[#1A1A1A]/20 px-0 py-3 focus:border-[#064E3B] focus:ring-0 rounded-none placeholder:text-[#1A1A1A]/40 transition-colors"
+    },
+    "navigation": {
+      "wrapper": "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      "glass": "bg-[#F9F9F7]/80 backdrop-blur-md border-b border-[#1A1A1A]/5"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "grain": "pointer-events-none fixed inset-0 z-[9999] opacity-[0.03] mix-blend-multiply bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]"
+    },
+    "borders": {
+      "subtle": "border border-[#1A1A1A]/10"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scroll": "lenis",
+    "transitions": {
+      "page": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}",
+      "hover": "transition-all duration-300 ease-out"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": [
+        "https://images.unsplash.com/photo-1705232497552-abd05ad64485?q=80&w=2000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1759925847175-01d42373454b?q=80&w=2000&auto=format&fit=crop"
+      ],
+      "store_interior": [
+        "https://images.unsplash.com/photo-1769107805465-bfd41863f1a0?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1750603247133-1fd1b4e4aca4?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "textures": [
+        "https://images.unsplash.com/photo-1527167598984-8802d8028eea?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1725677356693-cdd8b255250a?q=80&w=1000&auto=format&fit=crop"
+      ],
+      "placeholders": {
+        "product": "https://images.unsplash.com/photo-1760287363707-851f4780b98c?q=80&w=800&auto=format&fit=crop",
+        "logo": "https://placehold.co/200x80/064E3B/FFFFFF?text=ODHANEE"
+      }
+    },
+    "icons": "lucide-react (thin stroke width: 1.5px)"
+  },
+  "instructions_to_main_agent": [
+    "Implement 'lenis' for smooth scrolling immediately in the root layout.",
+    "Use the 'Playfair Display' font for all headings to establish the luxury brand identity.",
+    "Do not use standard Shadcn cards for products; use the custom 'product' card style defined in components.",
+    "Ensure the 'grain' texture overlay is present on all pages to avoid the 'digital flatness'.",
+    "The 'About' page should use the 'bento_grid' layout to tell the boutique's story.",
+    "For the 'Shop' page, prioritize large images and minimal text. The product is the hero.",
+    "Use the provided image URLs as placeholders. The user mentioned 'attached logos', but since they are not accessible, use the text placeholder or a generic luxury font logo.",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Maintain the 'Jewel & Luxury' color palette strictly. Do not introduce random blues or reds."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI slop' aesthetics (generic gradients, centered text everywhere).",
+    "Use 2-3x more spacing than typical designs.",
+    "Dark colors look good when used independently without gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Every interaction needs micro-animations.",
+    "Use 'sonner' for toasts."
+  ]
+}
